@@ -55,7 +55,7 @@ scope — the running `sway` service.
 - `charly.yml` — the `sway:` candy entity (description, `require`, `env`,
   `env_accept`, `distro`, `service`, `plan`) plus its `skill:` entity.
 - `config`, `sway-wrapper` — the staged compositor config and launcher.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
